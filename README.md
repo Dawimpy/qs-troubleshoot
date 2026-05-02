@@ -17,3 +17,4 @@ TODO:
 - [x]Customise systemtray popup
 - [ ]Color match wallpaper plz :3 - matugen time
 # qs-troubleshoot
+# qs-troubleshoot
